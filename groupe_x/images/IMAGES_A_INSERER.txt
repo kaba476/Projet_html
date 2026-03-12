@@ -1,0 +1,10 @@
+Placer les fichiers image suivants dans ce dossier (images/) :
+
+  logo.png    → Logo du site (header, toutes les pages)
+  hero.png    → Illustration de la bannière d'accueil (index.html)
+  about.png   → Visuel de la section À propos (about.html)
+  blog-1.jpg  → Image de l'article 1 (blog.html)
+  blog-2.jpg  → Image de l'article 2 (blog.html)
+  blog-3.jpg  → Image de l'article 3 (blog.html)
+
+Dans chaque fichier HTML, un commentaire "IMAGE À INSÉRER" indique l'emplacement et le nom du fichier attendu.

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- En-tête commun (identique sur toutes les pages) -->
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            <!-- IMAGE À INSÉRER : logo (images/logo.png) -->
+            <img src="images/logo.png" alt="Logo du site">
+        </a>
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section présentation : texte à gauche, image à droite (Flexbox) -->
+        <section class="about">
+            <div class="about-content">
+                <div class="about-text">
+                    <h1 class="about-title">À propos de nous</h1>
+                    <p class="about-desc">Nous sommes une équipe passionnée qui accompagne ses clients depuis plusieurs années. Notre mission : proposer des solutions adaptées, dans un esprit de qualité et de proximité. Découvrez notre histoire et nos valeurs.</p>
+                </div>
+                <div class="about-image">
+                    <!-- IMAGE À INSÉRER : photo ou visuel "à propos" (images/about.png, format paysage conseillé) -->
+                    <img src="images/about.png" alt="Présentation de l'équipe">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p class="footer-name">Mon Site</p>
+            <p class="footer-copyright">© 2025 Mon Site. Tous droits réservés.</p>
+            <div class="footer-social">
+                <a href="#" class="footer-link" aria-label="Facebook">Facebook</a>
+                <a href="#" class="footer-link" aria-label="Twitter">Twitter</a>
+                <a href="#" class="footer-link" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

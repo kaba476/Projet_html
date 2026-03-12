@@ -1,0 +1,78 @@
+q<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- En-tête commun : logo + menu de navigation -->
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            <!-- IMAGE À INSÉRER : logo du site (dossier images/logo.png, format PNG recommandé) -->
+            <img src="images/logo.png" alt="Logo du site">
+        </a>
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section hero : bannière d'accueil (titre + texte + CTA + image) -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Bienvenue sur notre site</h1>
+                    <p class="hero-desc">Découvrez nos services et solutions adaptés à vos besoins. Une équipe à votre écoute pour vous accompagner.</p>
+                    <a href="contact.html" class="btn hero-btn">Nous contacter</a>
+                </div>
+                <div class="hero-image">
+                    <!-- IMAGE À INSÉRER : illustration hero (dossier images/hero.png, grande image mise en valeur) -->
+                    <img src="images/hero.png" alt="Illustration hero">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section features : 3 cartes (icône, titre, texte) -->
+        <section class="features">
+            <div class="features-inner">
+                <div class="feature-card">
+                    <div class="feature-icon">★</div>
+                    <h3 class="feature-title">Qualité</h3>
+                    <p class="feature-text">Nous garantissons un travail soigné et des solutions fiables pour tous vos projets.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">◆</div>
+                    <h3 class="feature-title">Rapidité</h3>
+                    <p class="feature-text">Réactivité et délais respectés pour vous livrer dans les temps.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">●</div>
+                    <h3 class="feature-title">Support</h3>
+                    <p class="feature-text">Une équipe disponible pour vous accompagner avant et après livraison.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page commun : nom du site, copyright, liens réseaux -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p class="footer-name">Mon Site</p>
+            <p class="footer-copyright">© 2025 Mon Site. Tous droits réservés.</p>
+            <div class="footer-social">
+                <a href="#" class="footer-link" aria-label="Facebook">Facebook</a>
+                <a href="#" class="footer-link" aria-label="Twitter">Twitter</a>
+                <a href="#" class="footer-link" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

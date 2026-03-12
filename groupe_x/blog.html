@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            <!-- IMAGE À INSÉRER : logo (images/logo.png) -->
+            <img src="images/logo.png" alt="Logo du site">
+        </a>
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Grille d'articles : chaque carte = image + titre + résumé + bouton -->
+        <section class="blog">
+            <div class="blog-grid">
+                <!-- Article 1 -->
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <!-- IMAGE À INSÉRER : visuel article 1 (images/blog-1.jpg, format paysage) -->
+                        <img src="images/blog-1.jpg" alt="Article 1">
+                    </div>
+                    <div class="blog-card-body">
+                        <h3 class="blog-card-title">Premier article</h3>
+                        <p class="blog-card-summary">Découvrez les tendances et bonnes pratiques pour bien démarrer votre projet. Un guide concis et pratique.</p>
+                        <a href="#" class="btn blog-card-btn">Read more</a>
+                    </div>
+                </article>
+                <!-- Article 2 -->
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <!-- IMAGE À INSÉRER : visuel article 2 (images/blog-2.jpg) -->
+                        <img src="images/blog-2.jpg" alt="Article 2">
+                    </div>
+                    <div class="blog-card-body">
+                        <h3 class="blog-card-title">Deuxième article</h3>
+                        <p class="blog-card-summary">Retour d'expérience et conseils pour optimiser votre workflow et gagner en efficacité au quotidien.</p>
+                        <a href="#" class="btn blog-card-btn">Read more</a>
+                    </div>
+                </article>
+                <!-- Article 3 -->
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <!-- IMAGE À INSÉRER : visuel article 3 (images/blog-3.jpg) -->
+                        <img src="images/blog-3.jpg" alt="Article 3">
+                    </div>
+                    <div class="blog-card-body">
+                        <h3 class="blog-card-title">Troisième article</h3>
+                        <p class="blog-card-summary">Les outils et ressources indispensables pour aller plus loin. Une sélection testée et approuvée.</p>
+                        <a href="#" class="btn blog-card-btn">Read more</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p class="footer-name">Mon Site</p>
+            <p class="footer-copyright">© 2025 Mon Site. Tous droits réservés.</p>
+            <div class="footer-social">
+                <a href="#" class="footer-link" aria-label="Facebook">Facebook</a>
+                <a href="#" class="footer-link" aria-label="Twitter">Twitter</a>
+                <a href="#" class="footer-link" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
